@@ -1,0 +1,11 @@
+{
+  "name": "postgres-demo-api",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "bun run src/server.ts",
+    "dev": "bun --watch run src/server.ts"
+  },
+  "dependencies": {
+    "postgres": "^3.4.4"
+  }
+}
